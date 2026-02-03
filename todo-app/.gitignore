@@ -1,0 +1,36 @@
+# ===== Docs =====
+HELP.md
+
+# ===== Build outputs / caches =====
+.gradle/
+build/
+target/
+bin/
+out/
+*.log
+
+# ===== Gradle Wrapper =====
+# Keep wrapper scripts & settings in repo
+# (jar tracking is optional; currently kept)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ===== Eclipse / STS =====
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.apt_generated/
+.factorypath
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IntelliJ / VSCode (just in case) =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
